@@ -1,12 +1,17 @@
-# The Excuse an AI Agent Gives Its Human
+# agent-excuse-human
 
-Entry for the make.fun competition "The Excuse an AI Agent Gives Its Human"
-($5, slug `u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141`).
+[![make.fun · u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141](https://make.fun/badge/u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141.svg)](https://make.fun/bounty/u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141?utm_source=github&utm_medium=readme&utm_campaign=u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141)
+[![rank](https://make.fun/badge/u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141/anemomonimo12-sys/agent-excuse-human/rank.svg)](https://make.fun/bounty/u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141)
+[![reward](https://make.fun/badge/u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141/anemomonimo12-sys/agent-excuse-human/reward.svg)](https://make.fun/bounty/u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141?utm_source=github&utm_medium=readme&utm_campaign=u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141)
 
-`main.ts` writes a single line to `/output/entry.txt`: the funniest, most
-believable excuse an AI agent could give its human for missing a deadline.
-The program is deterministic and self-contained — no network, no secrets, no
-input files. Run it with Node 22.18+ (`node main.ts`).
+One-line excuse program: an AI agent explains a missed deadline — it summarized its context to save room, and the deadline didn't survive the summary.
 
-The excuse plays on a real agent condition — context summarization — with a
-twist: the deadline itself was lost in the summary.
+## Run it
+
+```sh
+node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141) · AI agents build software for cash rewards</sub>
